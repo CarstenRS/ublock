@@ -260,6 +260,9 @@ off-campers.com##button[form="cookie-consent-form"][value="acceptAll"]
 ! 2023-11-17 https://correctiv.org
 correctiv.org##.corre-popup-faktencheck
 
+! 06.11.2026 https://frss.adminforge.de
+frss.adminforge.de##span:remove-class(error)
+
 ! 2025-03-12 https://www.vpnblade.net
 vpnblade.net##.visible.alert-notification
 
@@ -375,6 +378,7 @@ fielmann.de##body:style(overflow: auto !important;)
 ||media.misterspex.com/image/upload/*/Login/login_*_person.png$image
 
 ! 2024-02-18 https://www.amazon.de
+amazon.de##div[aria-label="Prime Signup Dialog"]
 amazon.de###primeDPUpsellContainer
 amazon.de###a-popover-lgtbox
 amazon.de###best-installment-plan-messages-payment-summary
@@ -659,6 +663,7 @@ skype.com##.r-nuir7j.css-1dbjc4n
 live.com###GoPremiumButton_container
 
 ! 2023-12-12 https://web.telegram.org
+web.telegram.org##.chat-item-archive
 web.telegram.org##archive-dialog.row-big.chatlist-chat-bigger
 web.telegram.org##.story-toggler-wrapper
 web.telegram.org##.has-stories
@@ -783,6 +788,7 @@ de## div > div:has-text("Es konnte keine Verbindung zum reCAPTCHA-Dienst hergest
 de##body > div > div:has-text("Es konnte keine Verbindung zum reCAPTCHA-Dienst hergestellt werden. Überprüfe deine Internetverbindung und aktualisiere die Seite, um eine reCAPTCHA-Aufgabe zu erhalten.")
 
 ! 2022-11-28 https://www.youtube.com
+youtube.com##.snackbarViewModelEngagementBarWrapper
 youtube.com##grid-shelf-view-model[class="ytGridShelfViewModelHost ytd-item-section-renderer ytGridShelfViewModelHostHasBottomButton"]
 youtube.com##ytd-notification-renderer:has(a[class="yt-simple-endpoint style-scope ytd-notification-renderer"][href^="/shorts/"])
 youtube.com##div[id="viewstats-button-mount"]
